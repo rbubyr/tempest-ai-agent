@@ -1,17 +1,13 @@
 {
   "mcpServers": {
-    "Mosk log analyzer for Openstack": {
-      "command": "/Users/rbubyr/Projects/ai_mosk_loganalyzer/.venv/bin/python",
-      "args": [
-        "/Users/rbubyr/Projects/ai_mosk_loganalyzer/main.py"
-      ],
-      "description": "A set of tools that you can use to parse and analyze logs from Openstack"
-    },
     "MOSK Tempest agent": {
       "command": "/Users/rbubyr/Projects/mosk-tempest-agent/.venv/bin/python",
       "args": [
         "/Users/rbubyr/Projects/mosk-tempest-agent/main.py"
       ],
+      "env": {
+        "KUBECONFIG": "/Users/rbubyr/Projects/kubeconfig"
+      },
       "description": "Patch OSDPL for Tempest sleep/run, wait for pod, fetch logs from MOSK"
     }
   }
